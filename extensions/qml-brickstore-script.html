@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- script.cpp -->
+  <meta name="description" content="The root element of any BrickStore extension file.">
+  <title>Script QML Type | BrickStore Extensions</title>
+  <link rel="stylesheet" type="text/css" href="style/extensions.css" />
+</head>
+<body>
+<div class="main">
+<div class="main-rounded">
+<div class="navigationbar">
+    <ul>
+<li><a href="index.html">BrickStore Extensions</a></li>
+<li><a href="brickstore-qmlmodule.html" translate="no">BrickStore</a></li>
+<li>Script</li>
+    </ul>
+</div>
+<div class="content">
+    <div class="line">
+        <div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<div class="context">
+<h1 class="title" translate="no">Script QML Type</h1>
+<!-- $$$Script-brief -->
+<p>The root element of any BrickStore extension file. <a href="#details">More...</a></p>
+<!-- @@@Script -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import BrickStore 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-brickstore-script-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-brickstore-script.html#author-prop" translate="no">author</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-brickstore-script.html#name-prop" translate="no">name</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-brickstore-script.html#version-prop" translate="no">version</a></b> : string</li>
+</ul>
+<!-- $$$Script-description -->
+<h2 id="details">Detailed Description</h2>
+<p>The Script type is root element for any extension. The <code translate="no">name</code>, <code translate="no">author</code> and <code translate="no">version</code> properties are optional meta-data that should make it easier to manage extensions.</p>
+<p>There are currently two different types of extensions: UI extensions and print scripts. Any extension file can implement one or multiple types, although is practice is probably doesn't make too much sense to mix an UI extension implementation with a printing script.</p>
+<p>Print scripts have to add one or more <a href="qml-brickstore-printingscriptaction.html" translate="no">PrintingScriptAction</a> child elements to implement the actual printing.</p>
+<p>UI extensions have to add one or more <a href="qml-brickstore-extensionscriptaction.html" translate="no">ExtensionScriptAction</a> child elements to create hooks into BrickStore's main UI.</p>
+<!-- @@@Script -->
+<h2>Property Documentation</h2>
+<!-- $$$author -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="author-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">author</span> : <span class="type">string</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p><i>(Optional)</i> The author's name and/or contact details.</p>
+</div></div><!-- @@@author -->
+<br/>
+<!-- $$$name -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="name-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">name</span> : <span class="type">string</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p><i>(Optional)</i> The name of this extension. This string is not user visible, but should correspond to the author's preferred file name (without the <code translate="no">.bs.qml</code> extension).</p>
+</div></div><!-- @@@name -->
+<br/>
+<!-- $$$version -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="version-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">version</span> : <span class="type">string</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p><i>(Optional)</i> A version string for this script.</p>
+</div></div><!-- @@@version -->
+<br/>
+</div>
+   <p class="copy-notice">
+   <acronym title="Copyright">&copy;</acronym> 2004-2025 Robert Griebl.
+   The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the Free Software Foundation.
+   All trademarks are property of their respective owners.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
